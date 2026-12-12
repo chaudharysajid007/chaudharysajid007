@@ -2,7 +2,7 @@
 
 <img src="https://chaudharysajid007.vercel.app/sajid.jpg" width="130" style="border-radius:50%" alt="Ch Sajid Mansoor" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&color=00E0B8&center=true&vCenter=true&width=520&lines=Hi%2C+I'm+Ch+Sajid+Mansoor+%F0%9F%91%8B;MLT+Student+%40+NIH+Islamabad+%F0%9F%A7%AB;MERN+Full+Stack+Developer+%F0%9F%92%BB;Building+software+for+labs+%F0%9F%A7%AA" alt="Typing intro" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&color=00E0B8&center=true&vCenter=true&width=520&lines=Hi%2C+I'm+Ch+Sajid+Mansoor;MLT+Student+%40+NIH+Islamabad;MERN+Full+Stack+Developer;Building+software+for+labs" alt="Typing intro" />
 
 ### 🧫 Where the lab meets code
 
@@ -26,11 +26,42 @@
 
 ## 🚀 Featured projects
 
-| | Project | What it does | Links |
-|---|---|---|---|
-| 🧪 | **Hospital LIMS** | Laboratory Information System: order → receiving → work queue → results → versioned PDF report → Super Admin approval | [Live](https://hospital-lims-green.vercel.app) · [Code](https://github.com/chaudharysajid007/Hospital-lims) |
-| 📔 | **Meri Diary** | Offline-first PWA for diary, expenses and udhaar, with AES-256 encryption and fingerprint lock | [Code](https://github.com/chaudharysajid007/Expense-tracker) |
-| 🌌 | **Portfolio** | Animated React portfolio with starfield, 3D tilt cards and typing hero | [Live](https://chaudharysajid007.vercel.app) · [Code](https://github.com/chaudharysajid007/Portfolio) |
+### 🧪 Hospital LIMS
+> 🏥 A Laboratory Information System that follows a real diagnostic lab workflow
+
+<a href="https://hospital-lims-green.vercel.app"><img src="https://chaudharysajid007.vercel.app/projects/hospital-lims.jpg" width="100%" alt="Hospital LIMS" /></a>
+
+📝 Order → 📥 Receiving → 📋 Work Queue → 🔬 Results → 📄 PDF Report → ✅ Approval
+
+- 🔐 Role-based JWT login for Receptionist, Technician and Super Admin
+- 🚩 Automatic **HIGH / LOW** flags from reference ranges
+- 🦠 Culture & sensitivity (S / I / R) and descriptive result forms
+
+[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-7c5cff?style=for-the-badge)](https://hospital-lims-green.vercel.app)
+[![Code](https://img.shields.io/badge/💻_Code-24292e?style=for-the-badge&logo=github)](https://github.com/chaudharysajid007/Hospital-lims)
+
+<br/>
+
+### 📔 Meri Diary
+> 💰 A private, offline-first app for diary, expenses and udhaar
+
+<img src="https://chaudharysajid007.vercel.app/projects/meri-diary.jpg" width="100%" alt="Meri Diary" />
+
+- 📴 Works offline and syncs when the internet comes back
+- 🛡️ AES-256 encryption at rest and 👆 fingerprint lock
+- 🧾 Monthly PDF reports and 📲 home-screen install
+
+[![Code](https://img.shields.io/badge/💻_Code-24292e?style=for-the-badge&logo=github)](https://github.com/chaudharysajid007/Expense-tracker)
+
+<br/>
+
+### 🌌 Portfolio
+> ✨ My animated personal website, built from scratch
+
+- 🌠 Starfield background · 🃏 3D tilt cards · ⌨️ typing hero · 📱 fully responsive
+
+[![Live](https://img.shields.io/badge/🌐_Visit_Site-00e0b8?style=for-the-badge)](https://chaudharysajid007.vercel.app)
+[![Code](https://img.shields.io/badge/💻_Code-24292e?style=for-the-badge&logo=github)](https://github.com/chaudharysajid007/Portfolio)
 
 ---
 
