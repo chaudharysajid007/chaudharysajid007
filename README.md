@@ -6,7 +6,7 @@
 
 ### 🧫 Where the lab meets code
 
-[![Portfolio](https://img.shields.io/badge/🌌_Portfolio-chaudharysajid007.vercel.app-7c5cff?style=for-the-badge)](https://chaudharysajid007.vercel.app)
+[![Portfolio](https://img.shields.io/badge/🌌_Portfolio-chaudharysajid007.dev-7c5cff?style=for-the-badge)](https://chaudharysajid007.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chaudharysajid007)
 [![Email](https://img.shields.io/badge/Email-Say_hi-00e0b8?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chaudharysajid007@gmail.com)
 
@@ -60,7 +60,7 @@
 
 - 🌠 Starfield background · 🃏 3D tilt cards · ⌨️ typing hero · 📱 fully responsive
 
-[![Live](https://img.shields.io/badge/🌐_Visit_Site-00e0b8?style=for-the-badge)](https://chaudharysajid007.vercel.app)
+[![Live](https://img.shields.io/badge/🌐_Visit_Site-00e0b8?style=for-the-badge)](https://chaudharysajid007.dev)
 [![Code](https://img.shields.io/badge/💻_Code-24292e?style=for-the-badge&logo=github)](https://github.com/chaudharysajid007/Portfolio)
 
 ---
